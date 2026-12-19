@@ -1,0 +1,7 @@
+# Сырая выгрузка Scryfall слишком большая для git — храним только готовый mtg_cards.csv
+*.jsonl.gz
+*.json.gz
+oracle-cards*.json
+default-cards*.json
+.ipynb_checkpoints/
+__pycache__/
